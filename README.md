@@ -1,4 +1,4 @@
-# Your Full Name — Developer Portfolio
+kartikay — Developer Portfolio
 > B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
 
 ---
@@ -6,8 +6,8 @@
 ## Repository Index
 | Repository | Description | Tech Stack | Status |
 |------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/YOUR_USERNAME/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/YOUR_USERNAME/developer-portfolio) | This portfolio index | Markdown | Active |
+| [cse103-lab-LAB3](https://github.com/kartikay784k/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
+| [developer-portfolio](https://github.com/kartikay784k/developer-portfolio) | This portfolio index | Markdown | Active |
 
 ---
 
